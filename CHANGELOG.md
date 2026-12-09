@@ -1,7 +1,7 @@
 # Changelog
 
 Every version of Scalefy Workspaces. Installed apps offer new versions on their own, with an
-**Update** button; downloads are in [Releases](https://github.com/iamtulioleite/scalefy-workspaces-releases/releases).
+**Update** button; downloads are in [Releases](https://github.com/iamtulioleite/Scalefy-Workspaces/releases).
 
 ## 0.2.5 — 8 December 2026
 

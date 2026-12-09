@@ -2,10 +2,10 @@
 
 What's being built, what's next and what people ask for most.
 Suggestions come from the app (**Suggest an Improvement…** in the menu) and from
-[Ideas](https://github.com/iamtulioleite/scalefy-workspaces-releases/discussions/categories/ideas).
+[Ideas](https://github.com/iamtulioleite/Scalefy-Workspaces/discussions/categories/ideas).
 
 **Vote:** open a suggestion and click ▲ (sign in to GitHub; one vote per account).
-**Suggest:** [new idea](https://github.com/iamtulioleite/scalefy-workspaces-releases/discussions/new?category=ideas).
+**Suggest:** [new idea](https://github.com/iamtulioleite/Scalefy-Workspaces/discussions/new?category=ideas).
 
 ## 🚧 In progress
 _Nothing here yet._
@@ -16,7 +16,7 @@ _Nothing here yet._
 ## 💡 Most voted suggestions
 | Votes | Suggestion | Comments |
 |---:|---|---:|
-| **1** | [Expand Multi-Account Support to Other AI Platforms](https://github.com/iamtulioleite/scalefy-workspaces-releases/discussions/1) | 0 |
+| **1** | [Expand Multi-Account Support to Other AI Platforms](https://github.com/iamtulioleite/Scalefy-Workspaces/discussions/1) | 0 |
 
 ## ✅ Done
 _Nothing here yet._

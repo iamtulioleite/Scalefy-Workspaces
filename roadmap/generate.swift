@@ -15,7 +15,7 @@ import FoundationNetworking
 // MARK: Input
 
 let env = ProcessInfo.processInfo.environment
-let repo = env["GITHUB_REPOSITORY"] ?? "iamtulioleite/scalefy-workspaces-releases"
+let repo = env["GITHUB_REPOSITORY"] ?? "iamtulioleite/Scalefy-Workspaces"
 guard let token = env["GITHUB_TOKEN"], !token.isEmpty else { fail("Set GITHUB_TOKEN.") }
 let parts = repo.split(separator: "/").map(String.init)
 guard parts.count == 2 else { fail("GITHUB_REPOSITORY must be owner/name.") }
