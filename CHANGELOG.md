@@ -3,6 +3,32 @@
 Every version of Scalefy Workspaces. Installed apps offer new versions on their own, with an
 **Update** button; downloads are in [Releases](https://github.com/iamtulioleite/scalefy-workspaces-releases/releases).
 
+## 0.2.5 — 8 December 2026
+
+- **Reports tell plan use apart from API cost**: workspaces on an API key show an estimated API
+  cost; workspaces on a Claude plan (Pro, Max, Team) show their use at API prices only as a
+  reference, never added to the cost.
+- Plan or API is **detected from each workspace's Claude Code sign-in**, and you can change it per
+  workspace in Reports.
+
+## 0.2.4 — 7 December 2026
+
+- **Reports**: Claude Code token usage per workspace by day, week or month, with an estimated cost.
+  Off until you turn it on; only token counts, model and time are read, on your Mac.
+- **Simpler Settings**: links and the Claude Code command now live in each workspace, with a new
+  Advanced tab for the rest.
+- **About Scalefy Workspaces** in the menu bar, and suggestions open in their own window.
+- GitHub accounts refresh on their own when you come back to the app.
+
+## 0.2.3 — 3 December 2026
+
+- Your **workspace picture on Claude's Dock icon**, appearing and fading with the Dock. Choose
+  between this Dock badge (the default) and a separate Dock icon per workspace, with a preview in
+  Settings.
+- **Permissions are requested once at install**, in a single guided window.
+- **A GitHub account per workspace**: see which account each workspace uses, and connect or switch
+  it.
+
 ## 0.2.2 — 3 December 2026
 
 - **Runs on Intel Macs too**: one download for Apple silicon and Intel.

@@ -46,7 +46,8 @@ It's a small native Mac app that lives in the menu bar. No account, no server, n
 
 - One workspace per account or client, each with its **own sign-in, chats, settings, MCP servers
   and extensions**. Open as many as you like at the same time.
-- Every workspace gets its **own Dock icon** with a picture or initial and a colour, so
+- Every workspace shows its **picture or initial on Claude's Dock icon**, appearing and fading
+  with the Dock. Prefer one Dock icon per workspace? Switch to it in Settings, and
   <kbd>⌘</kbd><kbd>Tab</kbd> shows "Acme · Claude", not five identical Claude icons.
 - An optional **coloured border** around each workspace's windows, and its name shown briefly
   when you switch, so you always know which account you're typing into.
@@ -70,6 +71,19 @@ It's a small native Mac app that lives in the menu bar. No account, no server, n
 - **Shared or Isolated**: a workspace can see your global CLAUDE.md, skills, agents and commands,
   or nothing at all. The choice is stated plainly in the app.
 - A **shared skills library**: one folder of skills linked into every shared workspace.
+- A **GitHub account per workspace**: each workspace shows the GitHub account its Claude uses for
+  `gh` and `git`, and you can connect or switch accounts per workspace.
+
+**Usage reports**
+
+- A **Reports** tab charts Claude Code **token usage per workspace** by day, week or month, with
+  totals, the most used model and a breakdown per workspace, in Settings → Reports.
+- **Plan and API kept apart**: workspaces on a Claude plan (Pro, Max, Team) show their use at API
+  prices only as a reference, while workspaces on an API key show an **estimated API cost**. Which
+  is which is detected from each workspace's Claude Code sign-in, and you can change it.
+- **Off until you turn it on.** Reports read only token counts, model and time from Claude Code's
+  session files on your Mac. The text of your conversations is never kept, and nothing leaves the
+  Mac.
 
 **Links that land in the right place**
 
@@ -79,6 +93,7 @@ It's a small native Mac app that lives in the menu bar. No account, no server, n
 
 **Looked after**
 
+- **Permissions asked once**, at install, in a single guided window.
 - A **health check** per workspace (Claude version, data size, command, shortcut, link handler)
   with one-click **Repair**.
 - A safe **settings export** (no secrets), or a full local backup clearly labelled as holding
@@ -146,6 +161,9 @@ Scalefy Workspaces is built around what it **doesn't** do:
   decrypted, exported, logged or sent anywhere. Claude's data folders are treated as sealed boxes:
   created empty, measured, or moved whole, only after you confirm and never while that workspace
   is running.
+- **Reports are opt-in and local.** When you turn them on, only token counts, the model and the
+  time are read from Claude Code's session files. Conversation text is never kept, and the plan or
+  API check reads the account type, never a key.
 - **No telemetry, no analytics, no account.** The only network request the app makes is the update
   check against this repository, and you can turn it off in Settings → General.
 - **Nothing changes without asking.** Your `~/.claude` folder, PATH and shell files are only
@@ -211,7 +229,7 @@ Scalefy Workspaces is a native Swift app (AppKit and SwiftUI), with
 every release.
 
 - The core logic (workspace store and migrations, commands, link rules, folder bindings, log
-  redaction) is a separate library covered by **127 unit tests**.
+  redaction) is a separate library covered by **153 unit tests**.
 - An **integration test** with 31 checks runs every workspace in a throwaway home folder to prove
   they stay isolated from each other.
 - The design decisions are written down as ADRs, starting with the rules in
