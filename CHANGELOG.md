@@ -3,6 +3,17 @@
 Every version of Scalefy Workspaces. Installed apps offer new versions on their own, with an
 **Update** button; downloads are in [Releases](https://github.com/iamtulioleite/Scalefy-Workspaces/releases).
 
+## 0.2.6 — 22 December 2026
+
+- **Workspaces no longer close on their own** after macOS or app updates. Claude now opens
+  independently of the Dock shortcut and of Scalefy Workspaces, so a workspace keeps running when
+  either one quits or updates.
+- **No surprise changes when a permission flickers**: a brief change in Accessibility after an
+  update no longer quits or switches the Dock shortcuts, and an open workspace's shortcut is never
+  quit.
+- Each time a workspace closes, the app's log notes whether it was asked to, to trace any
+  unexpected close.
+
 ## 0.2.5 — 8 December 2026
 
 - **Reports tell plan use apart from API cost**: workspaces on an API key show an estimated API
